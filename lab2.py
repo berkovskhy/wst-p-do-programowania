@@ -1,5 +1,5 @@
 
-print ("beginnig")
+print ("beginning")
 
 print ("zad 1")
 
