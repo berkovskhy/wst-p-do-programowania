@@ -32,7 +32,7 @@ print(x, y, z)
 
 #####
 
-print("zad 3")
+print ("zad 3")
 
 nazwa_pliku = 'raport_maj.xlsx'
 if nazwa_pliku.endswith('.xlsx'):
