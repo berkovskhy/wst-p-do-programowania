@@ -91,7 +91,7 @@ tekst2 = input("Podaj drugi tekst: ")
 tekst3 = tekst1 + tekst2
 print("Połączone teksty:", tekst3)
 
-# podpunkt 6 (dokończenie z lab 3.2 - pierwsza połowa 1. i druga połowa 2.)
+# 9.6
 t1 = input("Podaj pierwszy tekst: ")
 t2 = input("Podaj drugi tekst: ")
 polowa1 = len(t1) // 2
