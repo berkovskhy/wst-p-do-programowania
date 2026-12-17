@@ -51,22 +51,22 @@ print("Po clear():", Moja_lista)
 # zad 2
 imiona = ["Kasia", "Adam", "Zosia", "Bartek"]
 
-# 2a Posortuj alfabetycznie i wyświetl
+# 2a 
 imiona.sort()
 print("a) Posortowane:", imiona)
 
-# 2b Dodaj na końcu dwie osoby i pobierz ostatnią poleceniem pop()
+# 2b 
 imiona.append("Marek")
 imiona.append("Ewa")
 ostatnia = imiona.pop()
 print("b) Pobrana osoba:", ostatnia)
 print("Lista po pop:", imiona)
 
-# 2c Na pozycji 3 dodaj jeszcze jedną osobę (indeks 2 to trzecia pozycja)
+# 2c 
 imiona.insert(2, "Tomek")
 print("c) Po dodaniu na 3 pozycji:", imiona)
 
-# 2d Odwróć kolejność na liście i zdubluj ją
+# 2d 
 imiona.reverse()
 imiona = imiona * 2
 print("d) Odwrócona i zdublowana:", imiona)
